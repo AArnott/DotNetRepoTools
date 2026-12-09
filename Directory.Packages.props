@@ -6,7 +6,7 @@
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
     <MicrosoftTestingPlatformVersion>2.5.3</MicrosoftTestingPlatformVersion>
     <MicrosoftBuildVersion>18.6.3</MicrosoftBuildVersion>
-    <NuGetVersion>8.0.0</NuGetVersion>
+    <NuGetVersion>8.0.1</NuGetVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Azure.Identity" Version="1.21.0" />
