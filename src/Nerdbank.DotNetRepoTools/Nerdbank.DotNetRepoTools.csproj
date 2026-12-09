@@ -1,7 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <!-- .NET 10 is the oldest supported runtime. The tool runs on that runtime and locates MSBuild from the installed SDK. -->
-    <TargetFrameworks>net10.0</TargetFrameworks>
+    <!-- .NET 10 is the oldest supported runtime. Also target the current runtime so a machine
+         whose only SDK is that version can still locate MSBuild. -->
+    <TargetFrameworks>net11.0;net10.0</TargetFrameworks>
     <OutputType>exe</OutputType>
     <ToolCommandName>repo</ToolCommandName>
     <PackAsTool>True</PackAsTool>
